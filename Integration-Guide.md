@@ -21,7 +21,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     implementation 'androidx.appcompat:appcompat:1.3.0'
     implementation 'com.google.android.material:material:1.4.0'
 
-    implementation 'com.adbc.sdk.greenp.v2:greenp_v2:1.5@aar'
+    implementation 'com.adbc.sdk.greenp.v2:greenp_v2:1.6@aar'
 }</code></pre>
 
 <br><br>
