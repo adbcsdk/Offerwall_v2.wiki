@@ -20,7 +20,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     // UI 구성을 위해 필요
     implementation 'com.google.android.material:material:1.4.0'
 
-    implementation 'com.adbc.sdk.greenp.v2:greenp_v2:1.3@aar'
+    implementation 'com.adbc.sdk.greenp.v2:greenp_v2:1.5@aar'
 }</code></pre>
 
 <br><br>
