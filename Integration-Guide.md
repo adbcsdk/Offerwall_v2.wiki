@@ -18,6 +18,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     // adid 사용을 위해 필요
     implementation 'com.google.android.gms:play-services-ads-identifier:17.0.0'
     // UI 구성을 위해 필요
+    implementation 'androidx.appcompat:appcompat:1.3.0'
     implementation 'com.google.android.material:material:1.4.0'
 
     implementation 'com.adbc.sdk.greenp.v2:greenp_v2:1.5@aar'
