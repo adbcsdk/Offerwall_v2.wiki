@@ -1,3 +1,7 @@
+# 2023.03.17 뉴스피드 적립 기능 추가
+
+<pre>SDK 2.0 버전 부터 뉴스피드 적립기능이 추가되었습니다.</pre>
+
 # 2023.01.19 설치된 어플리케이션 수집에 대한 모니터링 강화에 대한 안내
 
 <pre>최근 구글의 설치된 어플리케이션 수집에 대한 모니터링 강화로 인해 설치형 광고가 제거된 그린피 SDK 1.9 버전이 배포되었습니다.
@@ -27,7 +31,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     implementation 'androidx.appcompat:appcompat:1.3.0'
     implementation 'com.google.android.material:material:1.4.0'
 
-    implementation 'com.adbc.sdk.greenp.v2:greenp_v2:1.8@aar'
+    implementation 'com.adbc.sdk.greenp.v2:greenp_v2:2.0@aar'
 }</code></pre>
 
 <br><br>
