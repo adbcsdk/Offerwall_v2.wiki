@@ -1,4 +1,4 @@
-<pre>SDK 최신버전은 2.4 입니다.</pre>
+<pre>SDK 최신버전은 2.5 입니다.</pre>
 
 # 2023.03.17 뉴스피드 적립 기능 추가
 
@@ -33,7 +33,7 @@ build.gradle 파일에 아래의 내용을 추가합니다.
     implementation 'androidx.appcompat:appcompat:1.3.0'
     implementation 'com.google.android.material:material:1.4.0'
 
-    implementation 'com.adbc.sdk.greenp.v2:greenp_v2:2.4@aar'
+    implementation 'com.adbc.sdk.greenp.v2:greenp_v2:2.5@aar'
 }</code></pre>
 
 <br><br>
