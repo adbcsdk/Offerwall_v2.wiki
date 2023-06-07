@@ -1,4 +1,4 @@
-<pre>SDK 최신버전은 2.6 입니다.</pre>
+<pre>SDK 최신버전은 2.7 입니다.</pre>
 
 # 2023.03.17 뉴스피드 적립 기능 추가
 
@@ -99,4 +99,7 @@ OfferwallBuilder.setTitle(String title);
 OfferwallBuilder.setReferrer(String referrer);
 
 //오퍼월 호출
-OfferwallBuilder.showOfferwall(Activity activity);</pre>
+OfferwallBuilder.showOfferwall(Activity activity);
+
+//오퍼월 호출 ( 오퍼월 내 뉴스피드 적립 기능 제외하고자 하는 경우 호출 )
+OfferwallBuilder.showOfferwallWithoutNewsFeed(Activity activity);</pre>
