@@ -1,4 +1,9 @@
-<pre>SDK 최신버전은 2.7 입니다.</pre>
+<pre>SDK 최신버전은 2.8 입니다.</pre>
+
+# 2023.06.29 오퍼월 Fragment 기능 추가
+
+<pre>오퍼월 화면을 Fragment 로 제공하는 기능이 추가되었습니다.
+서비스 중인 앱에 자연스러운 UI 로 오퍼월 서비스를 이용하실 수 있습니다.</pre>
 
 # 2023.03.17 뉴스피드 적립 기능 추가
 
@@ -102,4 +107,7 @@ OfferwallBuilder.setReferrer(String referrer);
 OfferwallBuilder.showOfferwall(Activity activity);
 
 //오퍼월 호출 ( 오퍼월 내 뉴스피드 적립 기능 제외하고자 하는 경우 호출 )
-OfferwallBuilder.showOfferwallWithoutNewsFeed(Activity activity);</pre>
+OfferwallBuilder.showOfferwallWithoutNewsFeed(Activity activity);
+
+//오퍼월 Fragment 호출 ( OnRequestFragmentListener 를 통해 오퍼월 Fragment를 반환합니다. )
+OfferwallBuilder.requestOfferwallFragment(Activity activity, boolean useNewsfeed, OnRequestFragmentListener listener);</pre>
