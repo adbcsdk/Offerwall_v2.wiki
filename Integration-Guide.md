@@ -61,6 +61,14 @@ SDK를 사용할 수 없습니다.
 
 <br><br>
 
+# 오퍼월 테마 색상 변경
+
+<pre>color.xml 파일 내에 아래와 같은 값을 추가하여 원하는 컬러코드로 변경하시면 됩니다.
+&lt;color name="greenp_theme_color"&gt;#008577&lt;/color&gt;
+테마 색상은 텍스트, 버튼 등의 컬러로 기본 오렌지(EC5E00)컬러 입니다.</pre>
+
+<br><br>
+
 # SDK 사용법
 
 ### SDK 초기화
