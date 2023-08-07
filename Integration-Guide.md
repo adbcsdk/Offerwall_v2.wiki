@@ -1,4 +1,9 @@
-<pre>SDK 최신버전은 2.8 입니다.</pre>
+<pre>SDK 최신버전은 2.9 입니다.</pre>
+
+# 2023.08.07 Target sdk version 33 지원
+
+<pre>targetsdkversion 을 33 이상을 지원할 수 있도록 업데이트 되었습니다.
+매체에서 targetsdkversion 을 33 이상으로 설정하는 경우 파일 접근 권한을 요청하지 않는 문제를 수정하였습니다.</pre>
 
 # 2023.06.29 오퍼월 Fragment 기능 추가
 
