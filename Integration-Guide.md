@@ -1,4 +1,4 @@
-<pre>SDK 최신버전은 2.9 입니다.</pre>
+<pre>SDK 최신버전은 2.9.1 입니다.</pre>
 
 # 2023.08.07 Target sdk version 33 지원
 
